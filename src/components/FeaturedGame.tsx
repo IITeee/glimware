@@ -35,13 +35,13 @@ export function FeaturedGame() {
             <div className="shot-frame">
               <img
                 src="/media/pip-hub.jpg"
-                alt="Pip running along moonlit emerald jigsaw tiles on the Lantern Path, with an owl and a glowing mushroom treehouse."
+                alt="Pip in a snowy twilight pine forest on icy cobblestones lit by glowing braziers in First Snow."
                 width={1600}
                 height={900}
               />
             </div>
             <figcaption className="mt-3 text-[0.68rem] tracking-[0.16em] text-champagne uppercase">
-              Lantern Path — In-development gameplay
+              First Snow — In-development gameplay
             </figcaption>
           </figure>
           <figure className="reveal">
