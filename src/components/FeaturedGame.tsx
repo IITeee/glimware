@@ -35,26 +35,26 @@ export function FeaturedGame() {
             <div className="shot-frame">
               <img
                 src="/media/pip-hub.jpg"
-                alt="In-development footage of Pip standing in the hub among glowing puzzle-piece structures."
-                width={1014}
-                height={550}
+                alt="Pip running along moonlit emerald jigsaw tiles on the Lantern Path, with an owl and a glowing mushroom treehouse."
+                width={1600}
+                height={900}
               />
             </div>
             <figcaption className="mt-3 text-[0.68rem] tracking-[0.16em] text-champagne uppercase">
-              In-development footage
+              Lantern Path — In-development gameplay
             </figcaption>
           </figure>
           <figure className="reveal">
             <div className="shot-frame">
               <img
                 src="/media/pip-world.jpg"
-                alt="In-development footage of the Pip world map, with jigsaw-piece terrain and a lantern gate."
-                width={1014}
-                height={550}
+                alt="Pip among twilight floating islands with glowing light arches and a bounce mushroom in the Falling Isles."
+                width={1600}
+                height={900}
               />
             </div>
             <figcaption className="mt-3 text-[0.68rem] tracking-[0.16em] text-champagne uppercase">
-              In-development footage
+              Falling Isles — In-development gameplay
             </figcaption>
           </figure>
         </div>
