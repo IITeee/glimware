@@ -56,28 +56,12 @@ export function Contact() {
           <p className="kicker">Contact</p>
           <h2 className="display mt-4 text-4xl text-ivory md:text-5xl">Follow the work.</h2>
           <p className="mt-6 max-w-md text-base leading-7 text-mist">
-            Studio notes and project updates live on GitHub and itch.io. This page does not send
+            Studio notes and project updates are shared here on glimware.com. This page does not send
             mail or store submissions.
           </p>
           <div className="mt-8 flex flex-col gap-3 text-base">
             <a className="text-champagne hover:text-copper" href="https://glimware.com">
               glimware.com
-            </a>
-            <a
-              className="text-ivory hover:text-champagne"
-              href="https://github.com/IITeee"
-              target="_blank"
-              rel="noreferrer"
-            >
-              GitHub · IITeee
-            </a>
-            <a
-              className="text-ivory hover:text-champagne"
-              href="https://spliceee.itch.io"
-              target="_blank"
-              rel="noreferrer"
-            >
-              itch.io · Spliceee
             </a>
           </div>
         </div>
@@ -86,8 +70,7 @@ export function Contact() {
           <p className="kicker">Press & updates</p>
           <h3 className="mt-3 text-2xl text-ivory">Leave a note for the studio</h3>
           <p className="mt-3 text-sm leading-6 text-mist">
-            The form checks your details in the browser, then copies a note you can send through
-            GitHub or itch.io. Nothing is transmitted from this page.
+            The form checks your details in the browser, then copies the note to your clipboard. Nothing is transmitted from this page.
           </p>
 
           <div className="mt-6 grid gap-4">
@@ -144,7 +127,7 @@ export function Contact() {
           </button>
           {copied ? (
             <p className="mt-4 text-sm text-champagne" role="status">
-              Note copied. Send it through GitHub or itch.io — this page does not deliver messages.
+              Note copied to your clipboard — this page does not deliver messages.
             </p>
           ) : null}
         </form>

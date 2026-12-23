@@ -20,12 +20,6 @@ export function Footer() {
           <a href="https://glimware.com" className="hover:text-champagne">
             glimware.com
           </a>
-          <a href="https://github.com/IITeee" target="_blank" rel="noreferrer" className="hover:text-champagne">
-            GitHub
-          </a>
-          <a href="https://spliceee.itch.io" target="_blank" rel="noreferrer" className="hover:text-champagne">
-            itch.io
-          </a>
         </div>
       </div>
       <p className="mx-auto mt-8 max-w-6xl text-sm text-mist/80">
